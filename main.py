@@ -1,14 +1,15 @@
 """Forgot Your Password Again: The One-Line Excuse.
 
-Entry for the make.fun bounty: the password is remembered in shape
-but not in detail, down to the year the cat became punctuation.
+Push line chosen from 48 fresh variants by tournament vs the bombed
+blind1 line and generic controls: the unforgettable password lives
+on a sticky note stuck somewhere unforgettable.
 """
 
 import os
 
 LINE = (
-    "I remember it's my childhood cat, a year, and an exclamation mark; "
-    "I just can't recall which year Biscuit became punctuation."
+    "It was unforgettable, which is why I wrote it on a sticky note "
+    "and stuck it somewhere unforgettable."
 )
 MAX_CHARS = 140
 OUTPUT_DIR = "/output"

@@ -12,6 +12,14 @@ def test_line_within_limit():
     assert "\n" not in main.LINE, "entry must be a single line"
 
 
+def test_push_line_is_the_sticky_note_line():
+    # The push line: unforgettable password, unforgettable somewhere.
+    assert "sticky note" in main.LINE
+    assert main.LINE.count("unforgettable") == 2
+    assert main.LINE.count(".") == 1
+    assert len(main.LINE) == 100
+
+
 def test_output_behavior():
     with tempfile.TemporaryDirectory() as tmp:
         original_dir, original_path = main.OUTPUT_DIR, main.OUTPUT_PATH
